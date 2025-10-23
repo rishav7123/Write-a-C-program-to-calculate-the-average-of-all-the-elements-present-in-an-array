@@ -1,0 +1,1 @@
+# Write-a-C-program-to-calculate-the-average-of-all-the-elements-present-in-an-array
